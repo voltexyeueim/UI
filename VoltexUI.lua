@@ -14,7 +14,7 @@ local T1UIColor = {
     ["Border Color"] = Color3.fromRGB(255, 255, 255),
     ["Click Effect Color"] = Color3.fromRGB(0, 200, 255),
     ["Setting Icon Color"] = Color3.fromRGB(0, 200, 255),
-    ["Logo Image"] = "rbxassetid://128454735785657",
+    ["Logo Image"] = "rbxthumb://type=Asset&id=128454735785657&w=150&h=150",
     ["Search Icon Color"] = Color3.fromRGB(255, 255, 255),
     ["Search Icon Highlight Color"] = Color3.fromRGB(0, 200, 255),
     ["GUI Text Color"] = Color3.fromRGB(255, 255, 255),
@@ -138,7 +138,7 @@ btnHideFrame.BackgroundTransparency = getgenv().UIToggled and 0 or .25
 
 local imgHide = Instance.new('ImageLabel', btnHide)
 imgHide.AnchorPoint = Vector2.new(0, 0)
-imgHide.Image = getgenv().UIColor["Logo Image"]
+imgHide.Image = "rbxthumb://type=Asset&id=128454735785657&w=150&h=150"
 imgHide.BackgroundTransparency = 1
 imgHide.Size = UDim2.new(0, getgenv().UIToggled and (getgenv().T1 and 30 or 40) or (getgenv().T1 and 25 or 30), 0, getgenv().UIToggled and (getgenv().T1 and 30 or 40) or (getgenv().T1 and 25 or 30))
 imgHide.AnchorPoint = Vector2.new(.5, .5)
